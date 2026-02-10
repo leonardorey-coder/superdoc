@@ -1,0 +1,17 @@
+{
+  "name": "superdoc-collab-server",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "bun server.js",
+    "dev": "bun --watch server.js"
+  },
+  "dependencies": {
+    "@fastify/cors": "^10.0.0",
+    "@fastify/multipart": "^9.0.0",
+    "@fastify/websocket": "^11.0.0",
+    "@superdoc-dev/superdoc-yjs-collaboration": "^1.0.2",
+    "fastify": "^5.0.0"
+  }
+}

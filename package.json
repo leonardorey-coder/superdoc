@@ -1,0 +1,14 @@
+{
+  "name": "superdoc",
+  "private": true,
+  "description": "Editor DOCX local y colaborativo con SuperDoc",
+  "scripts": {
+    "install:all": "bun install --cwd app --ignore-scripts && bun install --cwd server",
+    "dev": "concurrently -n server,app -c yellow,cyan \"bun run --cwd server dev\" \"bun run --cwd app dev\"",
+    "dev:server": "bun run --cwd server dev",
+    "dev:app": "bun run --cwd app dev"
+  },
+  "devDependencies": {
+    "concurrently": "^9.0.0"
+  }
+}
